@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "*.blade.php": "blade"
+    },
+    "emmet.includeLanguages": {
+        "blade": "html"
+    },
+    "html.format.templating": true,
+    "php.validate.enable": true,
+    "php.suggest.basic": false,
+    "blade.format.enable": true
+}

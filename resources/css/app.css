@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .premium-input {
+        @apply w-full px-4 py-2.5 bg-white/5 border-2 border-white/5 rounded-[1.3rem] focus:bg-white/10 focus:border-indigo-400/30 transition-all duration-300 outline-none font-bold text-slate-900 placeholder:text-slate-400/50 text-sm shadow-sm;
+    }
+
+    .glass-card {
+        @apply bg-white/5 backdrop-blur-3xl border-2 border-white/10 shadow-2xl;
+    }
+}
